@@ -332,6 +332,34 @@ redirect_from:
 <div class="cv-section" id="cv-experience">
   <div class="cv-xp-list">
 
+    <!-- Orakl Oncology -->
+    <div class="cv-xp-item" style="--cv-accent:#6B3FA0;">
+      <div class="cv-xp-row">
+        <div class="cv-xp-info">
+          <div class="cv-xp-company">Orakl Oncology</div>
+          <div class="cv-xp-loc">AI &middot; Paris, France</div>
+          <div class="cv-xp-roles-row">
+            <span class="cv-xp-role-chip">Senior ML Engineer</span>
+          </div>
+        </div>
+        <div class="cv-xp-right">
+          <div class="cv-xp-years">Sep 2026 – now</div>
+          <div class="cv-xp-chevron"><i class="fas fa-chevron-down"></i></div>
+        </div>
+      </div>
+      <div class="cv-xp-body">
+        <div class="cv-xp-body-inner">
+          <p class="cv-xp-desc">Leading agentic strategy and architecture and shipping production-grade agentic pipelines. Contributing to AI x Bio research projects, from prototype to production.</p>
+          <div class="cv-tags">
+            <span class="cv-tag">Agentic AI</span>
+            <span class="cv-tag">Machine Learning</span>
+            <span class="cv-tag">AI for Biology</span>
+            <span class="cv-tag">Oncology</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- Moderna -->
     <div class="cv-xp-item" style="--cv-accent:#009FDF;">
       <div class="cv-xp-row">
@@ -346,7 +374,7 @@ redirect_from:
           </div>
         </div>
         <div class="cv-xp-right">
-          <div class="cv-xp-years">2022 – now</div>
+          <div class="cv-xp-years">Jun 2022 – Sep 2026</div>
           <div class="cv-xp-chevron"><i class="fas fa-chevron-down"></i></div>
         </div>
       </div>
@@ -374,7 +402,7 @@ redirect_from:
           </div>
         </div>
         <div class="cv-xp-right">
-          <div class="cv-xp-years">2021 – 2022</div>
+          <div class="cv-xp-years">Oct 2021 – May 2022</div>
           <div class="cv-xp-chevron"><i class="fas fa-chevron-down"></i></div>
         </div>
       </div>
