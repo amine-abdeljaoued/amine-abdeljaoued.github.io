@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "Hi, I'm Amine"
+seo_title: "Amine Abdeljaoued - AI & ML for Biology"
 author_profile: true
 redirect_from: 
   - /about/
