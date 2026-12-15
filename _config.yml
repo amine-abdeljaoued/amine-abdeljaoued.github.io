@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
-title                    : "Amine Abdeljaoued - AI & ML for Biology"
+title                    : "Amine Abdeljaoued - AI for Biology"
 title_separator          : "-"
 name                     : &name "Amine Abdeljaoued"
 description              : &description "Senior ML Engineer at Orakl Oncology. Writing about AI and machine learning for biology."   # Update this with a general description of your site, this is the default if not overridden by a page
